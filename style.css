@@ -1,0 +1,19 @@
+/*
+Theme Name: MinimalRead
+Theme URI: https://github.com/yourusername/minimal-read
+Author: Your Name
+Author URI: https://github.com/yourusername
+Description: Минималистичная WordPress-тема для блогов длинного формата в стиле Medium и Substack. Чистая типографика на Merriweather и Inter, тёмная и светлая темы, время чтения, кастомизация через Customizer, поддержка Block Editor и ACF.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.4
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: minimal-read
+Tags: blog, minimalist, dark-mode, custom-colors, custom-menu, featured-images, threaded-comments, translation-ready, block-styles, editor-style
+
+MinimalRead is licensed under the GPL v2 or later.
+*/
+
+/* Базовые стили подключаются через assets/css/main.css */
